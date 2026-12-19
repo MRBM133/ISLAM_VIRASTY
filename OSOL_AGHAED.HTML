@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اصول عقاید اسلامی</title>
+<meta name="description" content="آشنایی با اصول عقاید اسلامی: توحید، عدل، نبوت، امامت و معاد">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --emerald-900:#0a3d32;
+  --emerald-800:#0d5c4a;
+  --emerald-600:#12876c;
+  --gold:#c9a84c;
+  --gold-light:#e6cf8a;
+  --cream:#f7f4ec;
+  --paper:#fffdf8;
+  --ink:#1c2b28;
+  --muted:#5b6b66;
+  --shadow:0 4px 20px rgba(13,92,74,.05);
+  --shadow-hover:0 16px 40px rgba(13,92,74,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Vazirmatn',Tahoma,system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(247,244,236,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(13,92,74,.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--emerald-800);text-decoration:none;font-size:1.05rem}
+.brand .dot{width:10px;height:10px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 3px rgba(201,168,76,.2)}
+.nav nav{display:flex;gap:26px}
+.nav nav a{color:var(--muted);text-decoration:none;font-size:.95rem;transition:color .2s;position:relative}
+.nav nav a:hover{color:var(--emerald-800)}
+.nav nav a::after{content:"";position:absolute;bottom:-6px;right:50%;transform:translateX(50%);width:0;height:2px;background:var(--gold);transition:width .25s}
+.nav nav a:hover::after{width:100%}
+
+/* hero */
+.hero{position:relative;padding:100px 0 120px;text-align:center;background:radial-gradient(ellipse at top, rgba(13,92,74,.07), transparent 65%),var(--cream);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%230d5c4a' stroke-width='0.7'%3E%3Cpath d='M40 0V80M0 40H80M20 20L60 60M60 20L20 60'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Ccircle cx='40' cy='40' r='4'/%3E%3C/g%3E%3C/svg%3E");opacity:.05;pointer-events:none}
+.hero .container{position:relative}
+.eyebrow{display:inline-block;font-size:.85rem;color:var(--gold);letter-spacing:.04em;margin-bottom:18px;font-weight:600;padding:6px 16px;border:1px solid rgba(201,168,76,.35);border-radius:999px;background:rgba(201,168,76,.06)}
+.hero h1{font-size:clamp(2rem,5.5vw,3.4rem);font-weight:800;color:var(--emerald-900);margin-bottom:20px;line-height:1.35}
+.hero .lead{font-size:1.12rem;color:var(--muted);max-width:620px;margin:0 auto 36px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--emerald-800),var(--emerald-600));color:#fff;padding:14px 34px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.98rem;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 26px rgba(13,92,74,.25)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(13,92,74,.3)}
+
+/* sections */
+.section{padding:76px 0}
+.section.alt{background:var(--paper)}
+.section-title{font-size:clamp(1.5rem,3.5vw,2rem);font-weight:800;color:var(--emerald-900);text-align:center;margin-bottom:14px;position:relative}
+.section-title::after{content:"";display:block;width:48px;height:3px;background:var(--gold);border-radius:2px;margin:14px auto 0}
+.section-sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 48px;font-size:1rem}
+
+/* grid + cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:var(--paper);border-radius:20px;padding:32px 28px;border:1px solid rgba(13,92,74,.08);box-shadow:var(--shadow);opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.card.show{opacity:1;transform:translateY(0)}
+.card.show:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(201,168,76,.45)}
+.card .icon{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--emerald-800),var(--emerald-600));color:var(--gold-light);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.35rem;margin-bottom:22px;box-shadow:0 8px 18px rgba(13,92,74,.22)}
+.card h3{font-size:1.25rem;color:var(--emerald-900);margin-bottom:10px;font-weight:700}
+.card p{color:var(--muted);font-size:.97rem;line-height:1.85}
+
+/* quote */
+.quote-section{position:relative;padding:88px 0;background:linear-gradient(135deg,var(--emerald-900),var(--emerald-800));color:#fff;text-align:center;overflow:hidden}
+.quote-section::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='0.6'%3E%3Cpath d='M40 0V80M0 40H80M20 20L60 60M60 20L20 60'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Ccircle cx='40' cy='40' r='4'/%3E%3C/g%3E%3C/svg%3E");opacity:.07;pointer-events:none}
+.quote-section .container{position:relative}
+blockquote{font-size:clamp(1.3rem,3.2vw,1.9rem);font-weight:700;line-height:2.1;max-width:760px;margin:0 auto 18px}
+blockquote .ar{font-family:'Amiri','Scheherazade New','Traditional Arabic',serif;font-size:1.15em;font-weight:400}
+cite{display:block;font-style:normal;color:var(--gold-light);font-size:.95rem;font-weight:600}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.about-text h3{font-size:1.3rem;color:var(--emerald-900);margin-bottom:14px;font-weight:700}
+.about-text p{color:var(--muted);font-size:1rem;line-height:1.95;margin-bottom:14px}
+.about-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.about-list li{display:flex;align-items:center;gap:12px;color:var(--ink);font-size:.97rem}
+.about-list li::before{content:"";width:8px;height:8px;background:var(--gold);border-radius:50%;flex-shrink:0;box-shadow:0 0 0 3px rgba(201,168,76,.2)}
+.about-card{background:linear-gradient(135deg,var(--emerald-800),var(--emerald-600));border-radius:24px;padding:40px 32px;color:#fff;text-align:center;box-shadow:0 20px 50px rgba(13,92,74,.25)}
+.about-card .big{font-size:2.6rem;font-weight:800;color:var(--gold-light);line-height:1.2}
+.about-card .label{margin-top:10px;font-size:1rem;opacity:.9;line-height:1.7}
+
+/* footer */
+footer{background:var(--emerald-900);color:rgba(255,255,255,.65);padding:40px 0;text-align:center;font-size:.88rem}
+footer .container{display:flex;flex-direction:column;gap:8px}
+footer a{color:var(--gold-light);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* responsive */
+@media(max-width:760px){
+  .about-grid{grid-template-columns:1fr;gap:28px}
+  .nav nav{gap:18px}
+  .nav nav a{font-size:.88rem}
+  .hero{padding:64px 0 80px}
+  .section{padding:56px 0}
+  .quote-section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .card{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top"><span class="dot"></span> اصول عقاید</a>
+    <nav>
+      <a href="#osool">اصول دین</a>
+      <a href="#why">چرا مهم است؟</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container">
+    <span class="eyebrow">بسم الله الرحمن الرحیم</span>
+    <h1>اصول عقاید اسلامی</h1>
+    <p class="lead">پنج اصل بنیادین که باور به آن‌ها، ستون‌های ایمان هر مسلمان را می‌سازد؛ نقشهٔ راهی برای شناخت و آرامش دل.</p>
+    <a href="#osool" class="btn">آشنایی با اصول</a>
+  </div>
+</section>
+
+<section class="section" id="osool">
+  <div class="container">
+    <h2 class="section-title">اصول دین</h2>
+    <p class="section-sub">این پنج اصل، پایه‌های اعتقادی اسلام‌اند که هر مسلمان با آگاهی به آن‌ها ایمان می‌آورد.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">۱</div>
+        <h3>توحید</h3>
+        <p>باور به یگانگی خداوند؛ اینکه تنها آفریدگار و پروردگار جهان اوست و هیچ شریکی ندارد. «لا إله إلا الله» بنیادی‌ترین جملهٔ ایمان است.</p>
+      </article>
+      <article class="card">
+        <div class="icon">۲</div>
+        <h3>عدل</h3>
+        <p>باور به اینکه خداوند عادل مطلق است؛ به هیچ‌کس ستم نمی‌کند و هر انسانی را به اندازهٔ تلاش و کردارش پاداش یا کیفر می‌دهد.</p>
+      </article>
+      <article class="card">
+        <div class="icon">۳</div>
+        <h3>نبوت</h3>
+        <p>باور به اینکه خداوند برای هدایت بشر پیامبرانی برگزیده است؛ از حضرت آدم تا خاتم پیامبران، حضرت محمد مصطفی (ص).</p>
+      </article>
+      <article class="card">
+        <div class="icon">۴</div>
+        <h3>امامت</h3>
+        <p>باور به اینکه پس از پیامبر، رهبری امت اسلامی بر عهدهٔ امامانی معصوم و منصوب از سوی خداست تا راه هدایت ادامه یابد.</p>
+      </article>
+      <article class="card">
+        <div class="icon">۵</div>
+        <h3>معاد</h3>
+        <p>باور به اینکه پس از مرگ، حیات دیگری آغاز می‌شود و هر انسانی در روز قیامت در برابر کردار خویش پاسخگو خواهد بود.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container">
+    <blockquote>
+      <span class="ar">﴿شَهِدَ اللَّهُ أَنَّهُ لَا إِلَٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ﴾</span>
+    </blockquote>
+    <cite>سورهٔ آل عمران، آیهٔ ۱۸</cite>
+  </div>
+</section>
+
+<section class="section alt" id="why">
+  <div class="container">
+    <h2 class="section-title">چرا اصول عقاید مهم است؟</h2>
+    <p class="section-sub">شناخت این اصول، پایه‌ای است برای زندگی بر اساس حقیقت و آرامش دل.</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <h3>باور، ریشهٔ عمل</h3>
+        <p>اصول دین، باورهای بنیادینی هستند که هر مسلمان به آن‌ها اعتقاد دارد. این اصول، پایه‌های ایمان و چراغ راه زندگی‌اند.</p>
+        <p>در کنار فروع دین — که احکام عملی و وظایف روزمره را شامل می‌شوند — اصول دین دو بال ایمان را می‌سازند: یکی باور، دیگری عمل.</p>
+        <ul class="about-list">
+          <li>شناخت آگاهانه، نه تقلید کورکورانه</li>
+          <li>پایه‌ای برای آرامش و هدفمندی در زندگی</li>
+          <li>پیوند با ریشه‌های فکری و اخلاقی اسلام</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <div class="big">۵</div>
+        <div class="label">اصل بنیادین<br>ستون‌های ایمان</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>این وب‌سایت یک صفحهٔ ایستا است و روی <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a> میزبانی می‌شود.</div>
+    <div>ساخته‌شده با ❤ برای آشنایی با اصول عقاید اسلامی</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.card').forEach(function(c){c.classList.add('show')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});
+  },{threshold:.15});
+  document.querySelectorAll('.card').forEach(function(c){io.observe(c);});
+})();
+</script>
+</body>
+</html>
